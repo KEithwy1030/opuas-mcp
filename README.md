@@ -22,7 +22,7 @@ Add to your `claude_desktop_config.json` or Cursor/Antigravity MCP settings:
 }
 ```
 
-Get a free 7-day Trial API Key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/#contact. Questions: **hannah@kaimoweb.cloud**
+Get a free 7-day Trial API Key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/#contact?utm_source=github_mcp. Questions: **hannah@kaimoweb.cloud**
 
 ## Exposed Tools
 1. `opuas_get_sample_match` *(Public)* — Full live-assembled match bundle (overview, probability curve, xG shots, pass network, lineups)
