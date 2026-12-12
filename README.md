@@ -1,5 +1,7 @@
 # OpuAs MCP Server (`opuas-mcp`)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/keithwy1030/opuas-mcp)](https://m8ven.ai/mcp/keithwy1030/opuas-mcp?s=readme)
+
 Give Claude Desktop, Cursor, or Antigravity direct access to OpuAs live football win probabilities, xG shot telemetry (`spatial_3d`), and cross-source entity ID mapping.
 
 ## Quick Setup (Zero Key Needed for Sample & Capabilities)
