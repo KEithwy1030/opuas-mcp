@@ -8,6 +8,14 @@ from typing import Any
 
 import httpx
 from mcp.server.fastmcp import FastMCP
+from mcp.types import ToolAnnotations
+
+READ_ONLY = ToolAnnotations(
+    readOnlyHint=True,
+    destructiveHint=False,
+    idempotentHint=True,
+    openWorldHint=True,
+)
 
 DEFAULT_BASE_URL = os.environ.get("OPUAS_BASE_URL", "https://opuas.kaimoweb.cloud").rstrip("/")
 mcp = FastMCP("opuas-football")
@@ -42,19 +50,19 @@ def _get_json(path: str, params: dict[str, Any] | None = None, require_key: bool
         return data
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_get_sample_match() -> dict[str, Any]:
     """Fetch a complete unauthenticated live single-match JSON sample (overview, win probability curve, xG shots, pass network, lineups)."""
     return _get_json("/api/sample", require_key=False)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_get_capabilities() -> dict[str, Any]:
     """Inspect OpuAs active competition capabilities, database counts, and supported analytical modules (no API key required)."""
     return _get_json("/api/data-capabilities", require_key=False)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_get_live_feed(
     status: str | None = None,
     league: str | None = None,
@@ -69,21 +77,21 @@ def opuas_get_live_feed(
     )
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_get_match_probabilities(match_id: str) -> dict[str, Any]:
     """Fetch calibrated win probabilities, Poisson lambdas, cumulative xG, and formations for a single match_id."""
     safe_id = urllib.parse.quote(match_id.strip())
     return _get_json(f"/api/v1/matches/{safe_id}/probabilities", require_key=True)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_get_match_xg_3d(match_id: str) -> dict[str, Any]:
     """Fetch shot-level expected goals (xG) timeline and spatial_3d ball trajectory / goal-mouth / GK coordinates."""
     safe_id = urllib.parse.quote(match_id.strip())
     return _get_json(f"/api/matches/{safe_id}/xg", require_key=True)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 def opuas_lookup_entity_map(
     entity_type: str = "all",
     league: str | None = None,
