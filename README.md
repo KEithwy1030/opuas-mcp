@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.KEithwy1030/opuas-mcp -->
+
 # OpuAs MCP Server (`opuas-mcp`)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/keithwy1030-opuas-mcp-j7xqn7?v=680a71245ab01d5aa77f36b3c9b08dac)](https://m8ven.ai/mcp/keithwy1030-opuas-mcp-j7xqn7?s=readme)
