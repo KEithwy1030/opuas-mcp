@@ -80,14 +80,14 @@ def opuas_get_live_feed(
 @mcp.tool(annotations=READ_ONLY)
 def opuas_get_match_probabilities(match_id: str) -> dict[str, Any]:
     """Fetch calibrated win probabilities, Poisson lambdas, cumulative xG, and formations for a single match_id."""
-    safe_id = urllib.parse.quote(match_id.strip())
+    safe_id = urllib.parse.quote(match_id.strip(), safe="")
     return _get_json(f"/api/v1/matches/{safe_id}/probabilities", require_key=True)
 
 
 @mcp.tool(annotations=READ_ONLY)
 def opuas_get_match_xg_3d(match_id: str) -> dict[str, Any]:
     """Fetch shot-level expected goals (xG) timeline and spatial_3d ball trajectory / goal-mouth / GK coordinates."""
-    safe_id = urllib.parse.quote(match_id.strip())
+    safe_id = urllib.parse.quote(match_id.strip(), safe="")
     return _get_json(f"/api/matches/{safe_id}/xg", require_key=True)
 
 
