@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.KEithwy1030/opuas-mcp",
+  "title": "OpuAs Football Data",
+  "description": "Football event-level data: live win probability, xG shots, pass networks for 10 competitions.",
+  "repository": {
+    "url": "https://github.com/KEithwy1030/opuas-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://opuas.kaimoweb.cloud/go/mcp_registry",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "opuas-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "OpuAs API key (free 7-day trial at opuas.kaimoweb.cloud). Sample and capabilities tools work without a key.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true,
+          "name": "OPUAS_API_KEY"
+        }
+      ]
+    }
+  ]
+}
