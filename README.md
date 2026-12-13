@@ -1,4 +1,5 @@
 <!-- mcp-name: io.github.KEithwy1030/opuas-mcp -->
+[![KEithwy1030/opuas-mcp MCP server](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp)
 
 # OpuAs MCP Server (`opuas-mcp`)
 
