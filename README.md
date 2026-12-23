@@ -5,7 +5,7 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/keithwy1030-opuas-mcp-j7xqn7?v=680a71245ab01d5aa77f36b3c9b08dac)](https://m8ven.ai/mcp/keithwy1030-opuas-mcp-j7xqn7?s=readme)
 
-Give Claude Desktop, Cursor, or Antigravity direct access to OpuAs live football win probabilities, xG shot telemetry (`spatial_3d`), and cross-source entity ID mapping.
+Football data MCP server for Claude Desktop, Cursor, and other MCP clients: **live win probability curves, shot-level xG (with `spatial_3d` trajectories) and pass networks** for 10 competitions. **Free 1,000 requests/day, no credit card** — the sample and capabilities tools work with no key at all.
 
 ## Quick Setup (Zero Key Needed for Sample & Capabilities)
 
@@ -25,7 +25,7 @@ Add to your `claude_desktop_config.json` or Cursor/Antigravity MCP settings:
 }
 ```
 
-Get a free 7-day Trial API Key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/go/github_mcp. Questions: **hannah@kaimoweb.cloud**
+Get a free API key (**1,000 requests/day, no card**; optional 7-day deep trial at 5,000/day) at https://opuas.kaimoweb.cloud/go/github_mcp. Questions: **hannah@kaimoweb.cloud**
 
 ## Exposed Tools
 1. `opuas_get_sample_match` *(Public)* — Full live-assembled match bundle (overview, probability curve, xG shots, pass network, lineups)
@@ -44,3 +44,5 @@ Get a free 7-day Trial API Key (`1,000 req/day`) at https://opuas.kaimoweb.cloud
 - [Historical football data buyout](https://opuas.kaimoweb.cloud/historical-football-data?utm_source=github_mcp) — one-time 2018-2026 archive (SQLite/Parquet), no subscription
 - [Football data API for AI agents](https://opuas.kaimoweb.cloud/guides/football-data-api-for-ai-agents?utm_source=github_mcp) — MCP + REST setup
 - [Honest comparisons](https://opuas.kaimoweb.cloud/compare/?utm_source=github_mcp) — including where other APIs are broader or cheaper
+
+Also listed on [Glama](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp) and [LobeHub](https://lobehub.com/mcp/keithwy1030-opuas-mcp).
