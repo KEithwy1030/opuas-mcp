@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "author": "KEithwy1030",
   "authorUrl": "https://github.com/KEithwy1030",
-  "description": "Football data MCP server: live win probability curves, shot-level xG and pass networks for 10 competitions. Free 1,000 requests/day, no credit card; sample tools need no key.",
+  "description": "free 1,000 requests/day, no card, live win probability + shot xG + pass networks",
   "homepage": "https://opuas.kaimoweb.cloud/go/mcp_lobehub",
   "category": "sports",
   "tags": [
