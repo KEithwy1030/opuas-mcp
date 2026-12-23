@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "opuas-mcp"
 version = "0.1.0"
-description = "Official Model Context Protocol (MCP) server for OpuAs Quantitative Football Data API."
+description = "Football data MCP server: live win probability, shot-level xG and pass networks. Free 1,000/day, no card."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
