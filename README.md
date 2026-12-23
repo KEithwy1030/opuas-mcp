@@ -34,3 +34,13 @@ Get a free 7-day Trial API Key (`1,000 req/day`) at https://opuas.kaimoweb.cloud
 4. `opuas_get_match_probabilities` *(API Key)* — Single-match probabilities, Poisson lambdas, xG, and formations
 5. `opuas_get_match_xg_3d` *(API Key)* — Shot-level xG and `spatial_3d` trajectory/goal-mouth/GK coordinates
 6. `opuas_lookup_entity_map` *(API Key)* — Cross-source league/team ID mapping (EN/ZH names, league codes, team kits)
+
+## Data guides & comparisons
+
+- [Football Data API overview](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_mcp) — coverage, pricing (Free 1,000/day, no card), endpoints
+- [Live Win Probability API](https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=github_mcp) — minute-by-minute home/draw/away curve, backtestable history
+- [xG API](https://opuas.kaimoweb.cloud/xg-api?utm_source=github_mcp) — every shot with xG, xGOT and coordinates
+- [Pass Network API](https://opuas.kaimoweb.cloud/pass-network-api?utm_source=github_mcp) — player nodes + weighted pass edges per match
+- [Historical football data buyout](https://opuas.kaimoweb.cloud/historical-football-data?utm_source=github_mcp) — one-time 2018-2026 archive (SQLite/Parquet), no subscription
+- [Football data API for AI agents](https://opuas.kaimoweb.cloud/guides/football-data-api-for-ai-agents?utm_source=github_mcp) — MCP + REST setup
+- [Honest comparisons](https://opuas.kaimoweb.cloud/compare/?utm_source=github_mcp) — including where other APIs are broader or cheaper
