@@ -4,15 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "opuas-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Football data MCP server: live win probability, shot-level xG and pass networks. Free 1,000/day, no card."
-readme = "README.md"
+readme = "PYPI_README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = [
   "mcp>=1.0.0,<2",
   "httpx>=0.27.0",
 ]
+
+[project.urls]
+Homepage = "https://opuas.kaimoweb.cloud/football-data-api?utm_source=pypi_mcp"
+Documentation = "https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=pypi_mcp"
 
 [project.scripts]
 opuas-mcp = "opuas_mcp.server:main"
