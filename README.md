@@ -46,3 +46,6 @@ Get a free API key (**1,000 requests/day, no card**; optional 7-day deep trial a
 - [Honest comparisons](https://opuas.kaimoweb.cloud/compare/?utm_source=github_mcp) — including where other APIs are broader or cheaper
 
 Also listed on [Glama](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp) and [LobeHub](https://lobehub.com/mcp/keithwy1030-opuas-mcp).
+
+[![MCP Badge](https://lobehub.com/badge/mcp/keithwy1030-opuas-mcp)](https://lobehub.com/mcp/keithwy1030-opuas-mcp)
+
