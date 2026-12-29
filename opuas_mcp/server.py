@@ -27,7 +27,7 @@ def _get_json(path: str, params: dict[str, Any] | None = None, require_key: bool
         return {
             "ok": False,
             "code": "OPUAS_API_KEY_MISSING",
-            "message": "Set OPUAS_API_KEY in MCP server env. Request a free 7-day trial key at https://opuas.kaimoweb.cloud/go/github_mcp or try opuas_get_sample_match without a key.",
+            "message": "Set OPUAS_API_KEY in MCP server env. Get a free API key (1,000 requests/day forever, no card; optional 7-day evaluation trial at 5,000/day) at https://opuas.kaimoweb.cloud/go/github_mcp or try opuas_get_sample_match without a key.",
         }
 
     headers = {
