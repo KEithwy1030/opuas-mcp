@@ -60,3 +60,19 @@ Also listed on [Glama](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp) and [
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-keithwy1030-opuas-mcp-83877f31/badge.svg)](https://www.tensorblock.co/mcp/servers/github-keithwy1030-opuas-mcp-83877f31)
 
 
+
+## Install
+
+```bash
+pip install opuas-mcp
+```
+
+- Transport: stdio
+- Auth: API key via the `OPUAS_API_KEY` environment variable (optional — sample and capabilities tools work with no key; free key is 1,000 requests/day, no card)
+- Supported clients: Claude Desktop, Cursor, Codex, VS Code, and other MCP clients
+- License: MIT
+
+## Also on RapidAPI
+
+- [OpuAs on RapidAPI](https://rapidapi.com/keithwyong/api/opuas) — REST version: live win probability, shot-level xG with coordinates, pass networks; free tier 1,000 requests/day, no card.
+- [Live Win Probability API on RapidAPI](https://rapidapi.com/keithwyong/api/live-win-probability-api) — single-purpose live home/draw/away win probability endpoint.
