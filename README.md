@@ -57,4 +57,6 @@ Get a free API key (**1,000 requests/day, no card**; optional 7-day deep trial a
 Also listed on [Glama](https://glama.ai/mcp/servers/KEithwy1030/opuas-mcp) and [LobeHub](https://lobehub.com/mcp/keithwy1030-opuas-mcp).
 
 [![MCP Badge](https://lobehub.com/badge/mcp/keithwy1030-opuas-mcp)](https://lobehub.com/mcp/keithwy1030-opuas-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-keithwy1030-opuas-mcp-83877f31/badge.svg)](https://www.tensorblock.co/mcp/servers/github-keithwy1030-opuas-mcp-83877f31)
+
 
