@@ -7,13 +7,13 @@
     "url": "https://github.com/KEithwy1030/opuas-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://opuas.kaimoweb.cloud/go/mcp_registry",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "opuas-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
@@ -25,7 +25,8 @@
           "isSecret": true,
           "name": "OPUAS_API_KEY"
         }
-      ]
+      ],
+      "runtimeHint": "pip"
     }
   ]
 }
