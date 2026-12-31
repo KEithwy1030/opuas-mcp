@@ -17,6 +17,11 @@ dependencies = [
 [project.urls]
 Homepage = "https://opuas.kaimoweb.cloud/football-data-api?utm_source=pypi_mcp"
 Documentation = "https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=pypi_mcp"
+"Live Win Probability API" = "https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=pypi_mcp"
+"xG API" = "https://opuas.kaimoweb.cloud/xg-api?utm_source=pypi_mcp"
+"Pass Network API" = "https://opuas.kaimoweb.cloud/pass-network-api?utm_source=pypi_mcp"
+"Free Tier" = "https://opuas.kaimoweb.cloud/free-live-win-probability-api?utm_source=pypi_mcp"
+Source = "https://github.com/KEithwy1030/opuas-mcp"
 
 [project.scripts]
 opuas-mcp = "opuas_mcp.server:main"
